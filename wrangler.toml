@@ -1,0 +1,10 @@
+name = "financement-protestants"
+main = "worker.js"
+compatibility_date = "2026-12-30"
+workers_dev = true
+keep_vars = true
+
+[[d1_databases]]
+binding = "Db"
+database_name = "financement_projets_db"
+database_id = "62eef5d0-f0cf-40e0-8862-df7f4a244a69"
